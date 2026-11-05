@@ -1,0 +1,47 @@
+\begin{enunciado}{\ejExtra[parcial 18/11/25]}\fechaEjercicio{parcial 18/11/25}
+  Hallar todos los $a, b \en \enteros$ tales que $20a - 37b = 3$, $\congruencia{3a}{1}{5}$. Para los
+  $b$ hallados, dar el último dígito.
+\end{enunciado}
+
+\red{DESARROLLAR MAS LINDO}
+$$
+  \congruencia{3a}{1}{5}
+  \sii
+  \congruencia{a}{2}{5}
+  \Sii{def}
+  a = 5c + 2 ~ \llamada1
+$$
+
+Usar diofánticas:
+$$
+  20a - 37b = 3
+  \Sii{$\llamada1$}
+  20(5c + 2) - 37b = 3
+  \sii
+  100c - 37b = -37
+$$
+Solución general de la diofántica:
+$$
+  (c, b) = (0,1) + k(37, 100)
+  \sii
+  \llave{l}{
+    \congruencia{c}{0}{37} ~\llamada2
+    \congruencia{b}{1}{100}
+  }
+$$
+Ahí se ve que los $b = 100\cdot q + 1$ por lo cual tienen como último dígito al $1$.
+
+Por otro lado los valores de $a$, de $\llamada1$ usando $\llamada2$:
+$$
+  a
+  \igual{$\llamada1$}
+  5c + 2
+  \igual{$\llamada2$}
+  5(37\cdot k) + 2
+  = 185 k + 2
+$$
+
+\begin{aportes}
+  \item \aporte{\dirRepo}{naD GarRaz \github}
+\end{aportes}
+

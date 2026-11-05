@@ -13,7 +13,8 @@
                 $\entonces f \cdot g = \sumatoria{k=0}{n+m} (\sumatoria{i+j=k}{} a_i \cdot b_j) X^k \en \K[X]$
         \end{itemize}
 
-  \item \textit{Algoritmo de división}:\par
+  \item \textit{Algoritmo de división}:
+
         $f, g \en \K[X]$ no nulos, existen únicos $q$ y $R \en \K[X]$ tal que
         $$
           f = q \cdot g + R
@@ -117,16 +118,18 @@
                   f^{''}(\alpha) \igual{\red{!!}} 0
                 $
 
-          \item \hypertarget{teoria-7:lema-gauss}{\textit{Lema de Gauss:}}\par
+          \item \hypertarget{teoria-7:lema-gauss}{\textit{Lema de Gauss:}}
+
                 Sea $f = a_nX^n + \cdots + a_0 \en \enteros[X]$ con $a_0 \distinto 0.$ \red{Si $\frac{\alpha}{\beta} \en \racionales[X]$ es una raíz
-                  racional de $f$}, con $\alpha \ytext \beta \en \enteros$ coprimos, entonces $\alpha \divideA a_0 \ytext \beta \divideA a_n$.\par
+                  racional de $f$}, con $\alpha \ytext \beta \en \enteros$ coprimos, entonces $\alpha \divideA a_0 \ytext \beta \divideA a_n$.
 
                 El \textit{Lema de Gauss} implica que en el conjunto de fracciones irreducibles $\frac{\alpha}{\beta}$ están \red{todas} las raíces
                 racionales de $f$.
 
         \end{itemize}
 
-  \item \hypertarget{teoria-7:irreducibles}{Polinomios irreducibles}:\par
+  \item \hypertarget{teoria-7:irreducibles}{Polinomios irreducibles}:
+
         Sea $f \en K[X]$
         \begin{itemize}[label=\teoriaBulletMeh]
           \item
@@ -139,4 +142,22 @@
                 $g \distinto c$ y $g \distinto cf,\, \paratodo c \en K^{\times}$, es decir $f$ tiene algún divisor $g \en K[X]$ (no nulo
                 por definición) con $0 < \gr(g) < \gr(f).$
         \end{itemize}
+
+  \item \textit{Resultado útil en los ejercicios de Polinomios:}
+
+        Si tengo un número complejo en forma binómica $z = \red{a} + \red{b}i$:
+        $$
+          (x - z) \cdot ( x - \bar{z} ) =
+          (x - ( \red{a}+ \red{b}i ) ) \cdot ( x - (\red{a}- \red{b}i ) ) =
+          x^2 - 2\red{a}x + |z|^2
+        $$
+
+        Si tengo un número irracional en forma binómica $s = \red{a} + \sqrt{\red{b}}$:
+        $$
+          (x - s) \cdot (x - \bar{s}) =
+          \big( x - (\red{a} + \sqrt{\red{b}}) \big)
+          \cdot
+          \big( x - (\red{a} - \sqrt{\red{b}}) \big) =
+          x^2 - 2\red{a}x + (\red{a}^2 - \red{b})
+        $$
 \end{itemize}

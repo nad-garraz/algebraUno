@@ -1,0 +1,69 @@
+\begin{enunciado}{\ejExtra [parcial 18/11/25]}\fechaEjercicio{parcial 18/11/25}
+
+  \begin{enumerate}[label=\alph*)]
+    \item  Hallar todos los $n \en \naturales$ impares para los cuales
+          $$
+            \textstyle
+            (-1)^{n+8} = (\frac{1}{2} + i \frac{\sqrt{3}}{2})^n
+          $$
+
+    \item
+          Sea $w \en G_{17}$. Calcular la parte real de $(w^{45} + 3)(\conj{w}^{28} -3)$.
+  \end{enumerate}
+\end{enunciado}
+
+\begin{enumerate}[label=\alph*)]
+  \item
+        Acomodo:
+        $$
+          \begin{array}{rcl}
+            (-1)^{n+8} = (\frac{1}{2} + i \frac{\sqrt{3}}{2})^n
+             & \Sii{$n$ es impar}[\red{!}] &
+            -1 = e^{i \frac{\pi}{3}n}             \\
+             & \Sii{\red{!}}               &
+            \pi + \blue{2k \pi} = \frac{\pi}{3} n \\
+             & \sii                        &
+            3 + 6k = n                            \\
+             & \sii                        &
+            \cajaResultado{
+              \congruencia{n}{3}{6}
+            }                                     \\
+          \end{array}
+        $$
+
+  \item
+        Renombro la expresión del resultado como:
+        $$
+          \begin{array}{rcl}
+            z = (w^{45} + 3)(\conj{w}^{28} -3)
+             & \Sii{$w \en G_{17}$}[\red{!!}] &
+            z = (w^{11} + 3)(w^6 -3)            \\
+             & \sii                           &
+            z = w^{17} - 3w^{11} + 3 w^6 - 9    \\
+             & \Sii{\red{!}}                  &
+            z = -3w^{11} + 3 w^6 - 8 \llamada1
+          \end{array}
+        $$
+        Acá hay que usar que $Re(z) = \frac{z + \conj{z}}{2}$:
+        $$
+          \begin{array}{rcl}
+            \re(z) & =                   & \frac{z + \conj{z}}{2}                                          \\
+                   & \igual{$\llamada1$} & \frac{-3w^{11} + 3 w^6 - 8 + (\conj{- 3w^{11} + 3 w^6 - 8})}{2} \\
+                   & =                   & \frac{-3w^{11} + 3 w^6 - 8 - 3w^{-11} + 3 w^{-6} - 8}{2}        \\
+                   & \igual{\red{!}}     & \frac{-3w^{11} + 3 w^6 - 3w^{\red{6}} + 3 w^{\red{11}} - 16}{2} \\
+                   & =                   & -8
+          \end{array}
+        $$
+        Por lo tanto:
+        $$
+          \cajaResultado  {
+            \re((w^{45} + 3)(\conj{w}^{28} -3)) = -8
+          }
+        $$
+
+\end{enumerate}
+
+\begin{aportes}
+  \item \aporte{\dirRepo}{naD GarRaz \github}
+\end{aportes}
+
